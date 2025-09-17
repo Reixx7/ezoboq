@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mars Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><img src="img/image 2.png" alt=""><sup></sup></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Learning</a>
+      <a class="active" href="#">Shop</a>
+    </nav>
+    <button class="post-btn">+ Post yaratish</button>
+  </header>
+
+  <main class="container">
+    <div class="search-bar">
+      <h2>🛒 Magazin</h2>
+      <div class="search-group">
+        <input type="text" id="searchInput" placeholder="search..." />
+        <button id="searchBtn">click</button>
+      </div>
+      <div class="history">
+        <span>Haridlar tarixi</span>
+      </div>
+    </div>
+
+    <div  class="products-list">
+         <div id="products" class="product-list">
+            <!-- Продукты -->
+            <div class="product" data-name="Mars rug">
+                <img src="img/image 10.png" alt="">
+                <h3>Mars rug</h3>
+                <p>100 Coins</p>
+            </div>
+            <div class="product" data-name="Keyboard sticker">
+                <img src="img/image 22.png" alt="">
+                <h3>Keyboard sticker</h3>
+                <p>49 Coins</p>
+            </div>
+            <div class="product" data-name="Smart watch">
+                <img src="img/image 23.png" alt="">
+                <h3>Smart watch</h3>
+                <p>899 Coins</p>
+            </div>
+            <div class="product" data-name="Wireless keyboard">
+                <img src="img/image 24.png" alt="">
+                <h3>Wireless keyboard</h3>
+                <p>  350 Coins </p>
+            </div>
+            <div class="product" data-name="Mouse">
+                <img src="img/image 25.png" alt="">
+                <h3>Mouse</h3>
+                <p>359 Coins</p>
+            </div>
+            <div class="product" data-name="AirPods">
+                <img src="img/image 26.png" alt="">
+                <h3>AirPods</h3>
+                <p>499 Coins</p>
+            </div>
+            <div class="product" data-name="Powerbank">
+                <img src="img/image 27.png" alt="">
+                <h3>Powerbank</h3>
+                <p>899 Coins</p>
+            </div>
+            <div class="product" data-name="Usb flash drive">
+                <img src="img/image 28.png" alt="">
+                <h3>Usb flash drive</h3>
+                <p> 299 Coins</p>
+            </div>
+            <!-- Добавьте остальные товары аналогично -->
+        </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MARS IT School 2022</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
